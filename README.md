@@ -28,6 +28,7 @@ A curated list of tools for building **AI-powered automations**: workflow platfo
 - [Make](https://www.make.com) - Visual scenario builder with a large app library.
 - [Zapier](https://zapier.com) - Trigger/action automation across thousands of apps.
 - [Activepieces](https://www.activepieces.com) 🟢 - Open-source Zapier alternative with AI-friendly pieces.
+- [Orkas](https://github.com/Orkas-AI/Orkas) 🟢 - Desktop AI workspace that turns project tasks and selected sources into reviewable files with configurable assistants.
 - [Pipedream](https://pipedream.com) - Developer-first workflows with code steps and managed integrations.
 - [Windmill](https://www.windmill.dev) 🟢 - Scripts, flows and internal tools in one open-source platform.
 - [Node-RED](https://nodered.org) 🟢 - Flow-based programming, popular for IoT and event pipelines.
