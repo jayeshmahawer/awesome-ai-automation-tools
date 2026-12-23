@@ -102,6 +102,7 @@ A curated list of tools for building **AI-powered automations**: workflow platfo
 - [Replicate](https://replicate.com) - Run open-source models via API.
 - [Runway](https://runwayml.com) - AI video generation and editing.
 - [HeyGen](https://www.heygen.com) - AI avatar videos.
+- [MartLLM](https://martllm.com) 🟢 - Media API and MCP server for product shots and five-second product clips, quoted per call.
 
 ## Learning Resources
 
