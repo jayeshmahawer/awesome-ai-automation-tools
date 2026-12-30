@@ -109,6 +109,7 @@ A curated list of tools for building **AI-powered automations**: workflow platfo
 - [n8n Community Forum](https://community.n8n.io) - Questions, workflows and tips.
 - [n8n Workflow Library](https://n8n.io/workflows) - Official template gallery.
 - [n8n AI Automation Templates](https://github.com/jayeshmahawer/n8n-ai-automation-templates) - 49 curated workflows by this list's maintainer.
+- [NeoMundi n8n mission comparison](https://github.com/neomundi-io/n8n-nodes-neomundi) 🟢 - Import the local example to compare observations from two recorded agent workflows.
 
 ## Contributing
 
